@@ -1,4 +1,5 @@
 # How to send the patches?
+## Git commit your modification
 ## Generate the patches by git format-patch
 ```
 $>git fetch origin
