@@ -8,5 +8,5 @@ $>git format-patch -o patch origin/master
 ```
 ## Send the patches
 ```
-git send-email --to B@email.com --cc hypercos@freelists.org patch/*
+git send-email --to socware.help@gmail.com --to hypercos@freelists.org patch/*
 ```
