@@ -9,8 +9,8 @@ Licensed under GNU GPL v2
 ```
 $>apt-get install openocd
 ```
-* or you may wan to build by source http://openocd.org/
-* get the board support library
+* or build by source http://openocd.org/ to get a working openocd
+* then get the board support library
 ```
 $>git clone https://github.com/ibanezchen/liblinkit.git
 ```
