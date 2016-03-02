@@ -13,7 +13,7 @@ This makes the chip to enter the bootrom xmodem mode, which should probe console
 ```
 CCCCC
 ```
-## transmit the loader image
+## Transmit the loader image
 * Use the terminal program to transmit with xmodem, e.g. Ctrl+A, S if you are using the minicom.
 * select linklit/bin/loader.bin 
 
@@ -32,10 +32,10 @@ w. wait
 * select option 1
 * issue the xmodem transmission on liblinkit/bin/loader.bin
    
-## reboot into the loader mode
+## Reboot into the loader mode
 * remove the jumper to enter auto-boot mode
 ![](https://github.com/ibanezchen/wiki-attachments/blob/master/linkit.png)
-* press the reset button again 
+* Press the reset button again 
 ```
 fota: TMP is empty, skip upgrade                                                
                                                                                 
