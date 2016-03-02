@@ -7,7 +7,8 @@ $>sudo chmod 777 /dev/ttyACM0
 $>make brd-console
 ```
 * Push the reset button to enter the bootrom xmodem mode
-![](https://github.com/ibanezchen/wiki-attachments/blob/master/linkit.png)
+
+![](https://github.com/ibanezchen/wiki-attachments/blob/master/linkit-rst.png)
 ```
 CCCCC
 ```
@@ -23,4 +24,5 @@ fota: TMP is empty, skip upgrade
 c. boot app                                                                     
 w. wait                                  
 ```
-![](https://github.com/ibanezchen/wiki-attachments/blob/master/linkit-rst.png)
+
+![](https://github.com/ibanezchen/wiki-attachments/blob/master/linkit.png)
