@@ -6,15 +6,19 @@ $>cd liblinkit
 $>sudo chmod 777 /dev/ttyACM0 
 $>make brd-console
 ```
-## Push the reset button to enter the bootrom xmodem mode
+## Push the reset button 
 
 ![](https://github.com/ibanezchen/wiki-attachments/blob/master/linkit-rst.png)
-The console should probe like that:
+This makes the chip to enter the bootrom xmodem mode, which should probe console like that:
 ```
 CCCCC
 ```
-## use xmodem to transmit the loader image, e.g. Ctrl+A, S if you are using the minicom.
-## select linklit/bin/loader.bin to transmit and after it boots, it shows a menu like:
+## transmit the loader image
+* Use the terminal program to transmit with xmodem, e.g. Ctrl+A, S if you are using the minicom.
+* select linklit/bin/loader.bin 
+
+## Enter the loader
+After the transmission, the loader should boot and shows a menu like:
 ```
 fota: TMP is empty, skip upgrade                                                
                                                                                 
@@ -24,7 +28,7 @@ fota: TMP is empty, skip upgrade
 c. boot app                                                                     
 w. wait                                  
 ```
-## create the loader image on flash
+## Create the loader image on flash
 * select option 1
 * issue the xmodem transmission on liblinkit/bin/loader.bin
    
@@ -32,3 +36,12 @@ w. wait
 * remove the jumper to enter auto-boot mode
 ![](https://github.com/ibanezchen/wiki-attachments/blob/master/linkit.png)
 * press the reset button again 
+```
+fota: TMP is empty, skip upgrade                                                
+                                                                                
+1. up loader(0x0)                                                               
+2. up app(0x7c000)                                                              
+3. up ncp(0xb000)                                                               
+c. boot app                                                                     
+w. wait                                  
+```
