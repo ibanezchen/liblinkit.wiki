@@ -1,16 +1,3 @@
-# How to send the patches?
-## Git commit your modification
-## Generate the patches by git format-patch
-```
-$>git fetch origin
-$>git rebase origin/master
-$>mkdir -p patch
-$>git format-patch -o patch origin/master
-```
-## Send the patches
-```
-git send-email --to socware.help@gmail.com --to hypercos@freelists.org patch/*
-```
 
 # Debug on emulation suite
 ```
@@ -82,4 +69,18 @@ Transfer rate: 16 KB/sec, 9810 bytes/write.
 ```
 $>sudo chmod 777 /dev/ttyACM0 
 $>make brd-console
+```
+
+# How to send the patches?
+## Git commit your modification
+## Generate the patches by git format-patch
+```
+$>git fetch origin
+$>git rebase origin/master
+$>mkdir -p patch
+$>git format-patch -o patch origin/master
+```
+## Send the patches
+```
+git send-email --to socware.help@gmail.com --to hypercos@freelists.org patch/*
 ```
