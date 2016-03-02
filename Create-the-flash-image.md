@@ -45,3 +45,29 @@ fota: TMP is empty, skip upgrade
 c. boot app                                                                     
 w. wait                                  
 ```
+
+## Build the application rom image
+```
+$>cd liblinkit
+$>make main.rom
+```
+
+## Create the application image
+* Press the reset button the enter the loader mode
+* Select option 2
+* Issue the xmodem transmission on liblinkit/main.rom
+* Reboot and the loader will boot the application after polling 3 seconds.
+```
+1. up loader(0x0)                                                               
+2. up app(0x7c000)                                                              
+3. up ncp(0xb000)                                                               
+c. boot app                                                                     
+w. wait                                                                         
+  0                                                                             
+==c                                                                             
+slow 50                                                                         
+fast 30                                                                         
+slow 50                                                                         
+fast 30                                                                         
+fast 30                                             
+```
