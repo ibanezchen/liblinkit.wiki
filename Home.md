@@ -1,13 +1,3 @@
-
-# Debug on emulation suite
-```
-$>cd hyperCOS/src-hello
-$>make && make sim-dbg
-# open another terminal 
-$>$>cd hyperCOS/src-hello
-$>make ddd
-```
-
 # Debug on EVBs
 * install openocd version >= 0.9.0
 ```
